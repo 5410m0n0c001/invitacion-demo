@@ -724,7 +724,7 @@ ul {
 }
 
 .countdown-section {
-    background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('../Invitaci\xf3n\20 Virtual\20 Boda\20 Fotogr\xe1fico\20 Verde\20 y\20 Blanco.png');
+    background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9));
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

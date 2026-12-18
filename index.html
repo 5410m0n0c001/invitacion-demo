@@ -15,7 +15,6 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/styles.css?v=1.0.7">
-    <link rel="stylesheet" href="css/styles-premium.css">
     
     <!-- Driver.js CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.css"/>
@@ -48,14 +47,14 @@
     <meta name="twitter:image" content="https://5410m0n0c001.github.io/invitacion-demo/mini.jpg">
     
     <!-- Preload critical assets -->
-    <link rel="preload" href="sobre.mp4?v=2" as="video" type="video/mp4">
+    <link rel="preload" href="sobre.mp4?v=3" as="video" type="video/mp4">
 </head>
 <body>
 
     <!-- SOBRE DE CARTA - Pantalla de entrada -->
     <div class="envelope-screen" id="envelope-screen">
         <video id="envelope-video" class="envelope-video" muted playsinline preload="auto">
-            <source src="sobre.mp4?v=2" type="video/mp4">
+            <source src="sobre.mp4?v=3" type="video/mp4">
         </video>
     </div>
 
@@ -78,7 +77,7 @@
 
     <!-- Reproductor de Audio -->
     <button class="audio-btn" id="audio-btn" aria-label="Reproducir música">
-        <video id="audio-btn-video" src="music2.mp4" muted loop autoplay playsinline></video>
+        <video id="audio-btn-video" src="music2.mp4?v=3" muted loop autoplay playsinline></video>
     </button>
     
     <!-- Botón Compartir Sticky -->
@@ -87,7 +86,7 @@
     </button>
 
     <audio id="bg-music" loop>
-        <source src="music.mp3" type="audio/mpeg">
+        <source src="music.mp3?v=3" type="audio/mpeg">
     </audio>
 
     <!-- Hojas decorativas flotantes -->
@@ -106,7 +105,7 @@
             
             <div class="hero-video-container reveal" id="hero-video-container">
                 <video class="hero-video" loop muted playsinline preload="none">
-                    <source src="portada.mp4?v=2" type="video/mp4">
+                    <source src="portada.mp4?v=3" type="video/mp4">
                 </video>
             </div>
 
